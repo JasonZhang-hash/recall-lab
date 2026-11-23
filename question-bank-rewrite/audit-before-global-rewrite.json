@@ -1,0 +1,5048 @@
+{
+  "generatedAt": "2026-07-23T03:26:51.690Z",
+  "totalCards": 1093,
+  "scope": "Phase 01–18 question bank; Phase 00 is intentionally outside this review.",
+  "criteria": [
+    "role_template",
+    "relevance_template",
+    "claim_template",
+    "generic_statement",
+    "vague_explanation",
+    "workflow_template",
+    "learning_goal"
+  ],
+  "byPhase": {
+    "10": {
+      "cards": 81,
+      "flagged": 56,
+      "flags": {
+        "vague_explanation": 10,
+        "role_template": 20,
+        "relevance_template": 5,
+        "generic_statement": 14,
+        "claim_template": 7
+      },
+      "ids": [
+        {
+          "id": "p10-l01-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l01-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p10-l02-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l02-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l03-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l03-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p10-l04-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l04-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l04-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p10-l05-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l05-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l05-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l06-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l06-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p10-l07-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l07-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l08-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l08-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l08-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l09-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l09-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p10-l10-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l10-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l10-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p10-l11-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l11-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l11-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l12-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l12-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p10-l13-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l13-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l14-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l14-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l14-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l15-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l15-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p10-l16-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l16-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l16-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p10-l17-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l17-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l17-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l18-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l18-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p10-l19-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l20-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l20-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p10-l21-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l21-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p10-l22-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l22-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p10-l22-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p10-l25-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p10-l34-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "cards": 55,
+      "flagged": 46,
+      "flags": {
+        "relevance_template": 6,
+        "generic_statement": 11,
+        "role_template": 14,
+        "claim_template": 5,
+        "vague_explanation": 5,
+        "workflow_template": 5
+      },
+      "ids": [
+        {
+          "id": "p11-l01-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p11-l01-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l02-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l02-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p11-l02-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l03-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p11-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l04-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p11-l04-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l04-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l04-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p11-l05-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l05-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p11-l05-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l05-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p11-l06-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p11-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l07-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p11-l07-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l07-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l08-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l08-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p11-l08-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l09-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p11-l09-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l10-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p11-l10-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l10-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l10-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p11-l11-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l11-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p11-l11-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l11-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p11-l12-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p11-l12-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l13-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p11-l13-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l14-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p11-l14-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p11-l14-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l14-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p11-l15-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p11-l16-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p11-l16-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p11-l17-q1",
+          "flags": [
+            "role_template"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "cards": 57,
+      "flagged": 42,
+      "flags": {
+        "role_template": 16,
+        "claim_template": 6,
+        "relevance_template": 5,
+        "vague_explanation": 8,
+        "generic_statement": 7
+      },
+      "ids": [
+        {
+          "id": "p12-l01-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l01-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p12-l01-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p12-l02-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l03-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p12-l04-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l04-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p12-l04-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p12-l05-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l06-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p12-l07-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l07-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p12-l08-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l09-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p12-l10-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l10-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p12-l10-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p12-l11-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l11-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l12-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p12-l12-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l13-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l13-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p12-l13-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p12-l14-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l15-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p12-l16-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l16-q2",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p12-l17-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l17-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l18-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p12-l18-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l19-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l20-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l22-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l23-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p12-l23-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l24-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p12-l24-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l25-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p12-l25-q2",
+          "flags": [
+            "claim_template"
+          ]
+        }
+      ]
+    },
+    "13": {
+      "cards": 78,
+      "flagged": 61,
+      "flags": {
+        "vague_explanation": 8,
+        "role_template": 21,
+        "relevance_template": 4,
+        "generic_statement": 15,
+        "workflow_template": 6,
+        "claim_template": 7
+      },
+      "ids": [
+        {
+          "id": "p13-l01-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l01-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p13-l02-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l02-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l02-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p13-l03-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l03-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p13-l04-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l04-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l05-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l05-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l05-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l05-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p13-l06-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l06-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p13-l06-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p13-l07-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l07-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l08-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l08-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l08-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l09-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l09-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p13-l10-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l10-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l10-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p13-l11-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l11-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l11-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l11-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p13-l12-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l12-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p13-l13-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l13-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l14-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l14-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l14-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l15-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l15-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p13-l15-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p13-l16-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l16-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l16-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p13-l17-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l17-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l18-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l18-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p13-l18-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p13-l19-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l19-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l19-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p13-l20-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l20-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l20-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l21-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p13-l21-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p13-l22-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p13-l23-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p13-l23-q2",
+          "flags": [
+            "role_template"
+          ]
+        }
+      ]
+    },
+    "14": {
+      "cards": 124,
+      "flagged": 102,
+      "flags": {
+        "relevance_template": 14,
+        "generic_statement": 21,
+        "role_template": 34,
+        "workflow_template": 6,
+        "claim_template": 13,
+        "vague_explanation": 14
+      },
+      "ids": [
+        {
+          "id": "p14-l01-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l01-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l01-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p14-l02-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l02-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l02-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l03-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l04-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l04-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l04-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l05-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l05-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l05-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l06-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l07-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l07-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l07-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l07-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p14-l08-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l08-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l08-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l08-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p14-l09-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l09-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l10-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l10-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l10-q3",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p14-l11-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l11-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l11-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l11-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p14-l12-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l12-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l13-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l13-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l13-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l14-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l14-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l14-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l15-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l15-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l16-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l16-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l16-q3",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p14-l17-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l17-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l18-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l18-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l19-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l19-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l19-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l20-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l20-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l20-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l21-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l21-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l22-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l22-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l22-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l23-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l23-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l23-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l24-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l24-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l25-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l25-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l26-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l26-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l26-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l27-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l27-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l28-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l28-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l28-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l29-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l29-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l29-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l30-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l31-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l31-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l32-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l32-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l33-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l34-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l34-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l34-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l35-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l35-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l36-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l37-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l37-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l38-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l38-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l39-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p14-l40-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p14-l40-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p14-l41-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p14-l41-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p14-l42-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        }
+      ]
+    },
+    "15": {
+      "cards": 43,
+      "flagged": 30,
+      "flags": {
+        "role_template": 12,
+        "claim_template": 5,
+        "vague_explanation": 7,
+        "generic_statement": 5,
+        "relevance_template": 1
+      },
+      "ids": [
+        {
+          "id": "p15-l01-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l01-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p15-l02-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p15-l03-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p15-l04-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l04-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p15-l05-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p15-l06-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p15-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l07-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l07-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p15-l07-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p15-l08-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p15-l10-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l10-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p15-l11-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p15-l12-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p15-l13-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l13-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p15-l14-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p15-l14-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l15-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p15-l16-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l17-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p15-l19-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l20-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p15-l20-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l21-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p15-l21-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p15-l22-q1",
+          "flags": [
+            "role_template"
+          ]
+        }
+      ]
+    },
+    "16": {
+      "cards": 50,
+      "flagged": 40,
+      "flags": {
+        "vague_explanation": 9,
+        "generic_statement": 14,
+        "role_template": 10,
+        "claim_template": 7
+      },
+      "ids": [
+        {
+          "id": "p16-l01-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l02-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l02-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l03-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l03-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p16-l04-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l05-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l05-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l06-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l06-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p16-l07-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l08-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l08-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l09-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l09-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p16-l10-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l11-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l11-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l12-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l12-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p16-l13-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l13-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l14-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l14-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l15-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l15-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p16-l16-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l17-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l17-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l18-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l19-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l19-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l20-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l21-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l21-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p16-l22-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p16-l23-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p16-l24-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p16-l24-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p16-l25-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        }
+      ]
+    },
+    "17": {
+      "cards": 88,
+      "flagged": 73,
+      "flags": {
+        "relevance_template": 10,
+        "generic_statement": 17,
+        "role_template": 25,
+        "claim_template": 8,
+        "vague_explanation": 8,
+        "workflow_template": 5
+      },
+      "ids": [
+        {
+          "id": "p17-l01-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l01-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l02-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l02-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l02-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l03-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l04-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l04-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l04-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l04-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p17-l05-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l05-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l05-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l06-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l07-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l07-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l07-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l08-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l08-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l08-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l09-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l09-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l10-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l10-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l10-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l11-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l11-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l11-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l11-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p17-l12-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l12-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l13-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l13-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l13-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l13-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p17-l14-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l14-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l14-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l15-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l15-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l16-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l16-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l16-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l17-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l17-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l17-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l18-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l18-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l19-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l19-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l19-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l20-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l20-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l20-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l20-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p17-l21-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l22-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l22-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l23-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l23-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p17-l24-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p17-l25-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l25-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l25-q3",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p17-l26-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l26-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l27-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p17-l28-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p17-l28-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p17-l28-q3",
+          "flags": [
+            "role_template"
+          ]
+        }
+      ]
+    },
+    "18": {
+      "cards": 92,
+      "flagged": 66,
+      "flags": {
+        "role_template": 25,
+        "claim_template": 10,
+        "relevance_template": 7,
+        "vague_explanation": 9,
+        "generic_statement": 11,
+        "workflow_template": 4
+      },
+      "ids": [
+        {
+          "id": "p18-l01-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l01-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l01-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p18-l02-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l03-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l04-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l04-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l04-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p18-l05-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l05-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l06-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l06-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p18-l07-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l07-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l07-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p18-l08-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l08-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l09-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l09-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l10-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l10-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l10-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p18-l10-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p18-l11-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l11-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l12-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l12-q3",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p18-l13-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l13-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l13-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p18-l14-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l14-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l15-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l15-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l16-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l16-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l16-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p18-l17-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l17-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l17-q4",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l18-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l18-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l19-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l19-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l20-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l20-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l21-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l22-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l22-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l23-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l24-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l25-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l25-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l26-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l26-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l27-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p18-l27-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l27-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p18-l28-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p18-l28-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p18-l28-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p18-l29-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p18-l30-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        }
+      ]
+    },
+    "01": {
+      "cards": 63,
+      "flagged": 0,
+      "flags": {},
+      "ids": []
+    },
+    "02": {
+      "cards": 53,
+      "flagged": 40,
+      "flags": {
+        "relevance_template": 6,
+        "generic_statement": 10,
+        "role_template": 13,
+        "claim_template": 5,
+        "vague_explanation": 5,
+        "workflow_template": 1
+      },
+      "ids": [
+        {
+          "id": "p02-l01-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p02-l01-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l02-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l02-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p02-l02-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l03-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p02-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l04-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p02-l04-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l04-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l07-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p02-l07-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l07-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l08-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l08-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p02-l08-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l09-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p02-l09-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l10-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p02-l10-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l10-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l11-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l11-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p02-l11-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l12-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p02-l12-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l13-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p02-l13-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l14-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l14-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p02-l15-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p02-l15-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l16-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p02-l16-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l17-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p02-l17-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p02-l17-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p02-l17-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p02-l18-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        }
+      ]
+    },
+    "03": {
+      "cards": 38,
+      "flagged": 29,
+      "flags": {
+        "role_template": 11,
+        "claim_template": 5,
+        "relevance_template": 4,
+        "vague_explanation": 4,
+        "generic_statement": 5
+      },
+      "ids": [
+        {
+          "id": "p03-l01-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l01-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p03-l01-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p03-l02-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p03-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l03-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p03-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l04-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l04-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p03-l04-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p03-l05-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p03-l05-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l06-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p03-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l07-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l07-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p03-l07-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p03-l08-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p03-l08-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l08-q4",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p03-l09-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p03-l09-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l10-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l10-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p03-l10-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p03-l11-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p03-l12-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p03-l13-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p03-l13-q2",
+          "flags": [
+            "claim_template"
+          ]
+        }
+      ]
+    },
+    "04": {
+      "cards": 57,
+      "flagged": 46,
+      "flags": {
+        "vague_explanation": 10,
+        "role_template": 13,
+        "generic_statement": 16,
+        "claim_template": 7
+      },
+      "ids": [
+        {
+          "id": "p04-l01-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l02-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l02-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l03-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l03-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p04-l04-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l05-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l05-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l06-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l06-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p04-l07-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l08-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l08-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l09-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l09-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p04-l10-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l11-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l11-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l12-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l12-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p04-l13-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l14-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l14-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l14-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l15-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l15-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p04-l16-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l17-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l17-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l18-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l18-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p04-l19-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l20-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l21-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l22-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l23-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l23-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l23-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l24-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l25-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p04-l26-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p04-l27-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p04-l27-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p04-l28-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        }
+      ]
+    },
+    "05": {
+      "cards": 65,
+      "flagged": 56,
+      "flags": {
+        "relevance_template": 10,
+        "generic_statement": 9,
+        "role_template": 20,
+        "claim_template": 8,
+        "vague_explanation": 9
+      },
+      "ids": [
+        {
+          "id": "p05-l01-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l01-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l02-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l02-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l03-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l04-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l04-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l05-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l05-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l06-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l07-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l07-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l08-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l08-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l09-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l10-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l10-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l10-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l11-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l11-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l12-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l13-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l13-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l14-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l14-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l15-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l16-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l16-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l16-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l17-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l17-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l18-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l19-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l19-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l19-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l20-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l20-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l21-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l21-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l22-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l22-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l22-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l23-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l23-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p05-l23-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l24-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l25-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l26-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l27-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p05-l27-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l28-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p05-l28-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p05-l28-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p05-l29-q1",
+          "flags": [
+            "role_template"
+          ]
+        }
+      ]
+    },
+    "06": {
+      "cards": 32,
+      "flagged": 22,
+      "flags": {
+        "role_template": 9,
+        "claim_template": 3,
+        "relevance_template": 3,
+        "vague_explanation": 5,
+        "generic_statement": 2
+      },
+      "ids": [
+        {
+          "id": "p06-l01-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l01-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p06-l01-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p06-l02-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p06-l03-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p06-l04-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l04-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p06-l04-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p06-l05-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p06-l06-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l07-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l07-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p06-l08-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p06-l10-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l10-q2",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p06-l11-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p06-l12-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l13-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l14-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p06-l16-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l17-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p06-l17-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        }
+      ]
+    },
+    "07": {
+      "cards": 55,
+      "flagged": 41,
+      "flags": {
+        "vague_explanation": 6,
+        "role_template": 14,
+        "relevance_template": 2,
+        "generic_statement": 10,
+        "claim_template": 5,
+        "workflow_template": 4
+      },
+      "ids": [
+        {
+          "id": "p07-l01-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p07-l01-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l01-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p07-l02-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l02-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l03-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l03-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p07-l04-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p07-l04-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l05-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l05-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l05-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l05-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p07-l06-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l06-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p07-l07-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p07-l07-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l08-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l08-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l08-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l09-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l09-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p07-l10-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p07-l10-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l10-q4",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p07-l11-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l11-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l11-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l12-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l12-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p07-l12-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p07-l13-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p07-l14-q1",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l14-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p07-l14-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l14-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p07-l15-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p07-l15-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p07-l15-q4",
+          "flags": [
+            "workflow_template"
+          ]
+        },
+        {
+          "id": "p07-l16-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        }
+      ]
+    },
+    "08": {
+      "cards": 26,
+      "flagged": 23,
+      "flags": {
+        "relevance_template": 6,
+        "role_template": 7,
+        "claim_template": 3,
+        "vague_explanation": 4,
+        "generic_statement": 3
+      },
+      "ids": [
+        {
+          "id": "p08-l01-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p08-l02-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p08-l02-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p08-l03-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p08-l04-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p08-l04-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p08-l05-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p08-l06-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p08-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p08-l07-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p08-l07-q2",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p08-l08-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p08-l08-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p08-l09-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p08-l10-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p08-l10-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p08-l11-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p08-l12-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p08-l13-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p08-l14-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p08-l14-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p08-l14-q3",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p08-l19-q1",
+          "flags": [
+            "relevance_template"
+          ]
+        }
+      ]
+    },
+    "09": {
+      "cards": 36,
+      "flagged": 27,
+      "flags": {
+        "role_template": 11,
+        "claim_template": 4,
+        "relevance_template": 4,
+        "vague_explanation": 4,
+        "generic_statement": 4
+      },
+      "ids": [
+        {
+          "id": "p09-l01-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l01-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p09-l01-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p09-l02-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p09-l02-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l03-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p09-l03-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l04-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l04-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p09-l04-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p09-l05-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p09-l05-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l06-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p09-l06-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l07-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l07-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p09-l07-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p09-l08-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p09-l08-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l08-q4",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p09-l09-q2",
+          "flags": [
+            "generic_statement"
+          ]
+        },
+        {
+          "id": "p09-l09-q3",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l10-q1",
+          "flags": [
+            "role_template"
+          ]
+        },
+        {
+          "id": "p09-l10-q2",
+          "flags": [
+            "claim_template"
+          ]
+        },
+        {
+          "id": "p09-l10-q3",
+          "flags": [
+            "relevance_template"
+          ]
+        },
+        {
+          "id": "p09-l11-q1",
+          "flags": [
+            "vague_explanation"
+          ]
+        },
+        {
+          "id": "p09-l12-q2",
+          "flags": [
+            "role_template"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3656 @@
+[
+  {
+    "chapter": "p01-c01",
+    "lessonPath": "phases/01-math-foundations/01-linear-algebra-intuition",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p01-c02",
+    "lessonPath": "phases/01-math-foundations/02-vectors-matrices-operations",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p01-c03",
+    "lessonPath": "phases/01-math-foundations/03-matrix-transformations",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p01-c04",
+    "lessonPath": "phases/01-math-foundations/04-calculus-for-ml",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p01-c05",
+    "lessonPath": "phases/01-math-foundations/05-chain-rule-and-autodiff",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p01-c06",
+    "lessonPath": "phases/01-math-foundations/06-probability-and-distributions",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 16
+  },
+  {
+    "chapter": "p01-c07",
+    "lessonPath": "phases/01-math-foundations/07-bayes-theorem",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p01-c08",
+    "lessonPath": "phases/01-math-foundations/08-optimization",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p01-c09",
+    "lessonPath": "phases/01-math-foundations/09-information-theory",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p01-c10",
+    "lessonPath": "phases/01-math-foundations/10-dimensionality-reduction",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p01-c11",
+    "lessonPath": "phases/01-math-foundations/11-singular-value-decomposition",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p01-c12",
+    "lessonPath": "phases/01-math-foundations/12-tensor-operations",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p01-c13",
+    "lessonPath": "phases/01-math-foundations/13-numerical-stability",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 15
+  },
+  {
+    "chapter": "p01-c14",
+    "lessonPath": "phases/01-math-foundations/14-norms-and-distances",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 18
+  },
+  {
+    "chapter": "p01-c15",
+    "lessonPath": "phases/01-math-foundations/15-statistics-for-ml",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 22
+  },
+  {
+    "chapter": "p01-c16",
+    "lessonPath": "phases/01-math-foundations/16-sampling-methods",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 18
+  },
+  {
+    "chapter": "p01-c17",
+    "lessonPath": "phases/01-math-foundations/17-linear-systems",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 15
+  },
+  {
+    "chapter": "p01-c18",
+    "lessonPath": "phases/01-math-foundations/18-convex-optimization",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 16
+  },
+  {
+    "chapter": "p01-c19",
+    "lessonPath": "phases/01-math-foundations/19-complex-numbers",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p01-c20",
+    "lessonPath": "phases/01-math-foundations/20-fourier-transform",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 15
+  },
+  {
+    "chapter": "p01-c21",
+    "lessonPath": "phases/01-math-foundations/21-graph-theory",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p01-c22",
+    "lessonPath": "phases/01-math-foundations/22-stochastic-processes",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p02-c01",
+    "lessonPath": "phases/02-ml-fundamentals/01-what-is-machine-learning",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p02-c02",
+    "lessonPath": "phases/02-ml-fundamentals/02-linear-regression",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p02-c03",
+    "lessonPath": "phases/02-ml-fundamentals/03-logistic-regression",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p02-c04",
+    "lessonPath": "phases/02-ml-fundamentals/04-decision-trees",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p02-c05",
+    "lessonPath": "phases/02-ml-fundamentals/05-support-vector-machines",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 13
+  },
+  {
+    "chapter": "p02-c06",
+    "lessonPath": "phases/02-ml-fundamentals/06-knn-and-distances",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p02-c07",
+    "lessonPath": "phases/02-ml-fundamentals/07-unsupervised-learning",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p02-c08",
+    "lessonPath": "phases/02-ml-fundamentals/08-feature-engineering",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p02-c09",
+    "lessonPath": "phases/02-ml-fundamentals/09-model-evaluation",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p02-c10",
+    "lessonPath": "phases/02-ml-fundamentals/10-bias-variance",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p02-c11",
+    "lessonPath": "phases/02-ml-fundamentals/11-ensemble-methods",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p02-c12",
+    "lessonPath": "phases/02-ml-fundamentals/12-hyperparameter-tuning",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p02-c13",
+    "lessonPath": "phases/02-ml-fundamentals/13-ml-pipelines",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p02-c14",
+    "lessonPath": "phases/02-ml-fundamentals/14-naive-bayes",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p02-c15",
+    "lessonPath": "phases/02-ml-fundamentals/15-time-series",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p02-c16",
+    "lessonPath": "phases/02-ml-fundamentals/16-anomaly-detection",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p02-c17",
+    "lessonPath": "phases/02-ml-fundamentals/17-imbalanced-data",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p02-c18",
+    "lessonPath": "phases/02-ml-fundamentals/18-feature-selection",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c01",
+    "lessonPath": "phases/03-deep-learning-core/01-the-perceptron",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p03-c02",
+    "lessonPath": "phases/03-deep-learning-core/02-multi-layer-networks",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c03",
+    "lessonPath": "phases/03-deep-learning-core/03-backpropagation",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c04",
+    "lessonPath": "phases/03-deep-learning-core/04-activation-functions",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p03-c05",
+    "lessonPath": "phases/03-deep-learning-core/05-loss-functions",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c06",
+    "lessonPath": "phases/03-deep-learning-core/06-optimizers",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c07",
+    "lessonPath": "phases/03-deep-learning-core/07-regularization",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c08",
+    "lessonPath": "phases/03-deep-learning-core/08-weight-initialization",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c09",
+    "lessonPath": "phases/03-deep-learning-core/09-learning-rate-schedules",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c10",
+    "lessonPath": "phases/03-deep-learning-core/10-mini-framework",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c11",
+    "lessonPath": "phases/03-deep-learning-core/11-intro-to-pytorch",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c12",
+    "lessonPath": "phases/03-deep-learning-core/12-intro-to-jax",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p03-c13",
+    "lessonPath": "phases/03-deep-learning-core/13-debugging-neural-networks",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p04-c01",
+    "lessonPath": "phases/04-computer-vision/01-image-fundamentals",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c02",
+    "lessonPath": "phases/04-computer-vision/02-convolutions-from-scratch",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c03",
+    "lessonPath": "phases/04-computer-vision/03-cnns-lenet-to-resnet",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c04",
+    "lessonPath": "phases/04-computer-vision/04-image-classification",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c05",
+    "lessonPath": "phases/04-computer-vision/05-transfer-learning",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c06",
+    "lessonPath": "phases/04-computer-vision/06-object-detection-yolo",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c07",
+    "lessonPath": "phases/04-computer-vision/07-semantic-segmentation-unet",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c08",
+    "lessonPath": "phases/04-computer-vision/08-instance-segmentation-mask-rcnn",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c09",
+    "lessonPath": "phases/04-computer-vision/09-image-generation-gans",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c10",
+    "lessonPath": "phases/04-computer-vision/10-image-generation-diffusion",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c11",
+    "lessonPath": "phases/04-computer-vision/11-stable-diffusion",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c12",
+    "lessonPath": "phases/04-computer-vision/12-video-understanding",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c13",
+    "lessonPath": "phases/04-computer-vision/13-3d-vision-nerf",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c14",
+    "lessonPath": "phases/04-computer-vision/14-vision-transformers",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c15",
+    "lessonPath": "phases/04-computer-vision/15-real-time-edge",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c16",
+    "lessonPath": "phases/04-computer-vision/16-vision-pipeline-capstone",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c17",
+    "lessonPath": "phases/04-computer-vision/17-self-supervised-vision",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c18",
+    "lessonPath": "phases/04-computer-vision/18-open-vocab-clip",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c19",
+    "lessonPath": "phases/04-computer-vision/19-ocr-document-understanding",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c20",
+    "lessonPath": "phases/04-computer-vision/20-image-retrieval-metric",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c21",
+    "lessonPath": "phases/04-computer-vision/21-keypoint-pose",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c22",
+    "lessonPath": "phases/04-computer-vision/22-3d-gaussian-splatting",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c23",
+    "lessonPath": "phases/04-computer-vision/23-diffusion-transformers-rectified-flow",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c24",
+    "lessonPath": "phases/04-computer-vision/24-sam3-open-vocab-segmentation",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c25",
+    "lessonPath": "phases/04-computer-vision/25-vision-language-models",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c26",
+    "lessonPath": "phases/04-computer-vision/26-monocular-depth",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c27",
+    "lessonPath": "phases/04-computer-vision/27-multi-object-tracking",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p04-c28",
+    "lessonPath": "phases/04-computer-vision/28-world-models-video-diffusion",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p05-c01",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/01-text-processing",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p05-c02",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/02-bag-of-words-tfidf",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c03",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/03-word-embeddings-word2vec",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c04",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/04-glove-fasttext-subword",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p05-c05",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/05-sentiment-analysis",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p05-c06",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/06-named-entity-recognition",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c07",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/07-pos-tagging-parsing",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p05-c08",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/08-cnns-rnns-for-text",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c09",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/09-sequence-to-sequence",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c10",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/10-attention-mechanism",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p05-c11",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/11-machine-translation",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c12",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/12-text-summarization",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c13",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/13-question-answering",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c14",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/14-information-retrieval-search",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c15",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/15-topic-modeling",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p05-c16",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/16-text-generation-pre-transformer",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c17",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/17-chatbots-rule-to-neural",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p05-c18",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/18-multilingual-nlp",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c19",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/19-subword-tokenization",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c20",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/20-structured-outputs-constrained-decoding",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c21",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/21-nli-textual-entailment",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c22",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/22-embedding-models-deep-dive",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c23",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/23-chunking-strategies-rag",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c24",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/24-coreference-resolution",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c25",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/25-entity-linking",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c26",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/26-relation-extraction-kg",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c27",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/27-llm-evaluation-frameworks",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c28",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/28-long-context-evaluation",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p05-c29",
+    "lessonPath": "phases/05-nlp-foundations-to-advanced/29-dialogue-state-tracking",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 8,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c01",
+    "lessonPath": "phases/06-speech-and-audio/01-audio-fundamentals",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p06-c02",
+    "lessonPath": "phases/06-speech-and-audio/02-spectrograms-mel-features",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p06-c03",
+    "lessonPath": "phases/06-speech-and-audio/03-audio-classification",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c04",
+    "lessonPath": "phases/06-speech-and-audio/04-speech-recognition-asr",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c05",
+    "lessonPath": "phases/06-speech-and-audio/05-whisper-architecture-finetuning",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c06",
+    "lessonPath": "phases/06-speech-and-audio/06-speaker-recognition-verification",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p06-c07",
+    "lessonPath": "phases/06-speech-and-audio/07-text-to-speech",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p06-c08",
+    "lessonPath": "phases/06-speech-and-audio/08-voice-cloning-conversion",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c09",
+    "lessonPath": "phases/06-speech-and-audio/09-music-generation",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p06-c10",
+    "lessonPath": "phases/06-speech-and-audio/10-audio-language-models",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p06-c11",
+    "lessonPath": "phases/06-speech-and-audio/11-real-time-audio-processing",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c12",
+    "lessonPath": "phases/06-speech-and-audio/12-voice-assistant-pipeline",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p06-c13",
+    "lessonPath": "phases/06-speech-and-audio/13-neural-audio-codecs",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c14",
+    "lessonPath": "phases/06-speech-and-audio/14-voice-activity-detection-turn-taking",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c15",
+    "lessonPath": "phases/06-speech-and-audio/15-streaming-speech-to-speech-moshi-hibiki",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p06-c16",
+    "lessonPath": "phases/06-speech-and-audio/16-anti-spoofing-audio-watermarking",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p06-c17",
+    "lessonPath": "phases/06-speech-and-audio/17-audio-evaluation-metrics",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p07-c01",
+    "lessonPath": "phases/07-transformers-deep-dive/01-why-transformers",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p07-c02",
+    "lessonPath": "phases/07-transformers-deep-dive/02-self-attention-from-scratch",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p07-c03",
+    "lessonPath": "phases/07-transformers-deep-dive/03-multi-head-attention",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c04",
+    "lessonPath": "phases/07-transformers-deep-dive/04-positional-encoding",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c05",
+    "lessonPath": "phases/07-transformers-deep-dive/05-full-transformer",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c06",
+    "lessonPath": "phases/07-transformers-deep-dive/06-bert-masked-language-modeling",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c07",
+    "lessonPath": "phases/07-transformers-deep-dive/07-gpt-causal-language-modeling",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p07-c08",
+    "lessonPath": "phases/07-transformers-deep-dive/08-t5-bart-encoder-decoder",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c09",
+    "lessonPath": "phases/07-transformers-deep-dive/09-vision-transformers",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c10",
+    "lessonPath": "phases/07-transformers-deep-dive/10-audio-transformers-whisper",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c11",
+    "lessonPath": "phases/07-transformers-deep-dive/11-mixture-of-experts",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c12",
+    "lessonPath": "phases/07-transformers-deep-dive/12-kv-cache-flash-attention",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c13",
+    "lessonPath": "phases/07-transformers-deep-dive/13-scaling-laws",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c14",
+    "lessonPath": "phases/07-transformers-deep-dive/14-build-a-transformer-capstone",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c15",
+    "lessonPath": "phases/07-transformers-deep-dive/15-attention-variants",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p07-c16",
+    "lessonPath": "phases/07-transformers-deep-dive/16-speculative-decoding",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p08-c01",
+    "lessonPath": "phases/08-generative-ai/01-generative-models-taxonomy-history",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c02",
+    "lessonPath": "phases/08-generative-ai/02-autoencoders-vae",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p08-c03",
+    "lessonPath": "phases/08-generative-ai/03-gans-generator-discriminator",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c04",
+    "lessonPath": "phases/08-generative-ai/04-conditional-gans-pix2pix",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p08-c05",
+    "lessonPath": "phases/08-generative-ai/05-stylegan",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c06",
+    "lessonPath": "phases/08-generative-ai/06-diffusion-ddpm-from-scratch",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p08-c07",
+    "lessonPath": "phases/08-generative-ai/07-latent-diffusion-stable-diffusion",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c08",
+    "lessonPath": "phases/08-generative-ai/08-controlnet-lora-conditioning",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c09",
+    "lessonPath": "phases/08-generative-ai/09-inpainting-outpainting-editing",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c10",
+    "lessonPath": "phases/08-generative-ai/10-video-generation",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c11",
+    "lessonPath": "phases/08-generative-ai/11-audio-generation",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c12",
+    "lessonPath": "phases/08-generative-ai/12-3d-generation",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p08-c13",
+    "lessonPath": "phases/08-generative-ai/13-flow-matching-rectified-flows",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c14",
+    "lessonPath": "phases/08-generative-ai/14-evaluation-fid-clip-score",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p08-c19",
+    "lessonPath": "phases/08-generative-ai/19-visual-autoregressive-var",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p09-c01",
+    "lessonPath": "phases/09-reinforcement-learning/01-mdps-states-actions-rewards",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c02",
+    "lessonPath": "phases/09-reinforcement-learning/02-dynamic-programming",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p09-c03",
+    "lessonPath": "phases/09-reinforcement-learning/03-monte-carlo-methods",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c04",
+    "lessonPath": "phases/09-reinforcement-learning/04-q-learning-sarsa",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c05",
+    "lessonPath": "phases/09-reinforcement-learning/05-dqn",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c06",
+    "lessonPath": "phases/09-reinforcement-learning/06-policy-gradients-reinforce",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c07",
+    "lessonPath": "phases/09-reinforcement-learning/07-actor-critic-a2c-a3c",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c08",
+    "lessonPath": "phases/09-reinforcement-learning/08-ppo",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c09",
+    "lessonPath": "phases/09-reinforcement-learning/09-reward-modeling-rlhf",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c10",
+    "lessonPath": "phases/09-reinforcement-learning/10-multi-agent-rl",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c11",
+    "lessonPath": "phases/09-reinforcement-learning/11-sim-to-real-transfer",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p09-c12",
+    "lessonPath": "phases/09-reinforcement-learning/12-rl-for-games",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "reviewed-existing+key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p10-c01",
+    "lessonPath": "phases/10-llms-from-scratch/01-tokenizers",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c02",
+    "lessonPath": "phases/10-llms-from-scratch/02-building-a-tokenizer",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p10-c03",
+    "lessonPath": "phases/10-llms-from-scratch/03-data-pipelines",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c04",
+    "lessonPath": "phases/10-llms-from-scratch/04-pre-training-mini-gpt",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c05",
+    "lessonPath": "phases/10-llms-from-scratch/05-scaling-distributed",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c06",
+    "lessonPath": "phases/10-llms-from-scratch/06-instruction-tuning-sft",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p10-c07",
+    "lessonPath": "phases/10-llms-from-scratch/07-rlhf",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p10-c08",
+    "lessonPath": "phases/10-llms-from-scratch/08-dpo",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p10-c09",
+    "lessonPath": "phases/10-llms-from-scratch/09-constitutional-ai-self-improvement",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c10",
+    "lessonPath": "phases/10-llms-from-scratch/10-evaluation",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c11",
+    "lessonPath": "phases/10-llms-from-scratch/11-quantization",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 14
+  },
+  {
+    "chapter": "p10-c12",
+    "lessonPath": "phases/10-llms-from-scratch/12-inference-optimization",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c13",
+    "lessonPath": "phases/10-llms-from-scratch/13-building-complete-llm-pipeline",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c14",
+    "lessonPath": "phases/10-llms-from-scratch/14-open-models-architecture-walkthroughs",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c15",
+    "lessonPath": "phases/10-llms-from-scratch/15-speculative-decoding-eagle3",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c16",
+    "lessonPath": "phases/10-llms-from-scratch/16-differential-attention-v2",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p10-c17",
+    "lessonPath": "phases/10-llms-from-scratch/17-native-sparse-attention",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c18",
+    "lessonPath": "phases/10-llms-from-scratch/18-multi-token-prediction",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c19",
+    "lessonPath": "phases/10-llms-from-scratch/19-dualpipe-parallelism",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p10-c20",
+    "lessonPath": "phases/10-llms-from-scratch/20-deepseek-v3-walkthrough",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c21",
+    "lessonPath": "phases/10-llms-from-scratch/21-jamba-hybrid-ssm-transformer",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p10-c22",
+    "lessonPath": "phases/10-llms-from-scratch/22-async-hogwild-inference",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p10-c25",
+    "lessonPath": "phases/10-llms-from-scratch/25-speculative-decoding",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p10-c34",
+    "lessonPath": "phases/10-llms-from-scratch/34-gradient-checkpointing",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c01",
+    "lessonPath": "phases/11-llm-engineering/01-prompt-engineering",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c02",
+    "lessonPath": "phases/11-llm-engineering/02-few-shot-cot",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p11-c03",
+    "lessonPath": "phases/11-llm-engineering/03-structured-outputs",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c04",
+    "lessonPath": "phases/11-llm-engineering/04-embeddings",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 12
+  },
+  {
+    "chapter": "p11-c05",
+    "lessonPath": "phases/11-llm-engineering/05-context-engineering",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c06",
+    "lessonPath": "phases/11-llm-engineering/06-rag",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c07",
+    "lessonPath": "phases/11-llm-engineering/07-advanced-rag",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c08",
+    "lessonPath": "phases/11-llm-engineering/08-fine-tuning-lora",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c09",
+    "lessonPath": "phases/11-llm-engineering/09-function-calling",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c10",
+    "lessonPath": "phases/11-llm-engineering/10-evaluation",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c11",
+    "lessonPath": "phases/11-llm-engineering/11-caching-cost",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c12",
+    "lessonPath": "phases/11-llm-engineering/12-guardrails",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c13",
+    "lessonPath": "phases/11-llm-engineering/13-production-app",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p11-c14",
+    "lessonPath": "phases/11-llm-engineering/14-model-context-protocol",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p11-c15",
+    "lessonPath": "phases/11-llm-engineering/15-prompt-caching",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p11-c16",
+    "lessonPath": "phases/11-llm-engineering/16-langgraph-state-machines",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p11-c17",
+    "lessonPath": "phases/11-llm-engineering/17-agent-framework-tradeoffs",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p12-c01",
+    "lessonPath": "phases/12-multimodal-ai/01-vision-transformer-patch-tokens",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p12-c02",
+    "lessonPath": "phases/12-multimodal-ai/02-clip-contrastive-pretraining",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p12-c03",
+    "lessonPath": "phases/12-multimodal-ai/03-blip2-qformer-bridge",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p12-c04",
+    "lessonPath": "phases/12-multimodal-ai/04-flamingo-gated-cross-attention",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p12-c05",
+    "lessonPath": "phases/12-multimodal-ai/05-llava-visual-instruction-tuning",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p12-c06",
+    "lessonPath": "phases/12-multimodal-ai/06-any-resolution-patch-n-pack",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p12-c07",
+    "lessonPath": "phases/12-multimodal-ai/07-open-weight-vlm-recipes",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p12-c08",
+    "lessonPath": "phases/12-multimodal-ai/08-llava-onevision-single-multi-video",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c09",
+    "lessonPath": "phases/12-multimodal-ai/09-qwen-vl-family-dynamic-fps",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c10",
+    "lessonPath": "phases/12-multimodal-ai/10-internvl3-native-multimodal",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c11",
+    "lessonPath": "phases/12-multimodal-ai/11-chameleon-early-fusion-tokens",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c12",
+    "lessonPath": "phases/12-multimodal-ai/12-emu3-next-token-for-generation",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c13",
+    "lessonPath": "phases/12-multimodal-ai/13-transfusion-autoregressive-diffusion",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c14",
+    "lessonPath": "phases/12-multimodal-ai/14-show-o-discrete-diffusion-unified",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c15",
+    "lessonPath": "phases/12-multimodal-ai/15-janus-pro-decoupled-encoders",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c16",
+    "lessonPath": "phases/12-multimodal-ai/16-mio-any-to-any-streaming",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c17",
+    "lessonPath": "phases/12-multimodal-ai/17-video-language-temporal-grounding",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c18",
+    "lessonPath": "phases/12-multimodal-ai/18-long-video-million-token",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c19",
+    "lessonPath": "phases/12-multimodal-ai/19-audio-language-whisper-to-af3",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c20",
+    "lessonPath": "phases/12-multimodal-ai/20-omni-models-thinker-talker",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c21",
+    "lessonPath": "phases/12-multimodal-ai/21-embodied-vlas-openvla-pi0-groot",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c22",
+    "lessonPath": "phases/12-multimodal-ai/22-document-diagram-understanding",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c23",
+    "lessonPath": "phases/12-multimodal-ai/23-colpali-vision-native-rag",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p12-c24",
+    "lessonPath": "phases/12-multimodal-ai/24-multimodal-rag-cross-modal",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p12-c25",
+    "lessonPath": "phases/12-multimodal-ai/25-multimodal-agents-computer-use",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p13-c01",
+    "lessonPath": "phases/13-tools-and-protocols/01-the-tool-interface",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c02",
+    "lessonPath": "phases/13-tools-and-protocols/02-function-calling-deep-dive",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c03",
+    "lessonPath": "phases/13-tools-and-protocols/03-parallel-and-streaming-tool-calls",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c04",
+    "lessonPath": "phases/13-tools-and-protocols/04-structured-output",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c05",
+    "lessonPath": "phases/13-tools-and-protocols/05-tool-schema-design",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c06",
+    "lessonPath": "phases/13-tools-and-protocols/06-mcp-fundamentals",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c07",
+    "lessonPath": "phases/13-tools-and-protocols/07-building-an-mcp-server",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c08",
+    "lessonPath": "phases/13-tools-and-protocols/08-building-an-mcp-client",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c09",
+    "lessonPath": "phases/13-tools-and-protocols/09-mcp-transports",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c10",
+    "lessonPath": "phases/13-tools-and-protocols/10-mcp-resources-and-prompts",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c11",
+    "lessonPath": "phases/13-tools-and-protocols/11-mcp-sampling",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c12",
+    "lessonPath": "phases/13-tools-and-protocols/12-mcp-roots-and-elicitation",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c13",
+    "lessonPath": "phases/13-tools-and-protocols/13-mcp-async-tasks",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c14",
+    "lessonPath": "phases/13-tools-and-protocols/14-mcp-apps",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c15",
+    "lessonPath": "phases/13-tools-and-protocols/15-mcp-security-tool-poisoning",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c16",
+    "lessonPath": "phases/13-tools-and-protocols/16-mcp-security-oauth-2-1",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c17",
+    "lessonPath": "phases/13-tools-and-protocols/17-mcp-gateways-and-registries",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c18",
+    "lessonPath": "phases/13-tools-and-protocols/18-mcp-auth-production",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 14
+  },
+  {
+    "chapter": "p13-c19",
+    "lessonPath": "phases/13-tools-and-protocols/19-a2a-protocol",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c20",
+    "lessonPath": "phases/13-tools-and-protocols/20-opentelemetry-genai",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c21",
+    "lessonPath": "phases/13-tools-and-protocols/21-llm-routing-layer",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p13-c22",
+    "lessonPath": "phases/13-tools-and-protocols/22-skills-and-agent-sdks",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p13-c23",
+    "lessonPath": "phases/13-tools-and-protocols/23-capstone-tool-ecosystem",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p14-c01",
+    "lessonPath": "phases/14-agent-engineering/01-the-agent-loop",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c02",
+    "lessonPath": "phases/14-agent-engineering/02-rewoo-plan-and-execute",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c03",
+    "lessonPath": "phases/14-agent-engineering/03-reflexion-verbal-rl",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c04",
+    "lessonPath": "phases/14-agent-engineering/04-tree-of-thoughts-lats",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c05",
+    "lessonPath": "phases/14-agent-engineering/05-self-refine-and-critic",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c06",
+    "lessonPath": "phases/14-agent-engineering/06-tool-use-and-function-calling",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c07",
+    "lessonPath": "phases/14-agent-engineering/07-memory-virtual-context-memgpt",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c08",
+    "lessonPath": "phases/14-agent-engineering/08-memory-blocks-sleep-time-compute",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c09",
+    "lessonPath": "phases/14-agent-engineering/09-hybrid-memory-mem0",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c10",
+    "lessonPath": "phases/14-agent-engineering/10-skill-libraries-voyager",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c11",
+    "lessonPath": "phases/14-agent-engineering/11-planning-htn-and-evolutionary",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c12",
+    "lessonPath": "phases/14-agent-engineering/12-anthropic-workflow-patterns",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c13",
+    "lessonPath": "phases/14-agent-engineering/13-langgraph-stateful-graphs",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c14",
+    "lessonPath": "phases/14-agent-engineering/14-autogen-actor-model",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p14-c15",
+    "lessonPath": "phases/14-agent-engineering/15-crewai-role-based-crews",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 13
+  },
+  {
+    "chapter": "p14-c16",
+    "lessonPath": "phases/14-agent-engineering/16-openai-agents-sdk",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c17",
+    "lessonPath": "phases/14-agent-engineering/17-claude-agent-sdk",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c18",
+    "lessonPath": "phases/14-agent-engineering/18-agno-and-mastra-runtimes",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p14-c19",
+    "lessonPath": "phases/14-agent-engineering/19-benchmarks-swebench-gaia",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c20",
+    "lessonPath": "phases/14-agent-engineering/20-benchmarks-webarena-osworld",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c21",
+    "lessonPath": "phases/14-agent-engineering/21-computer-use-agents",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c22",
+    "lessonPath": "phases/14-agent-engineering/22-voice-agents-pipecat-livekit",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c23",
+    "lessonPath": "phases/14-agent-engineering/23-otel-genai-conventions",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c24",
+    "lessonPath": "phases/14-agent-engineering/24-agent-observability-platforms",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c25",
+    "lessonPath": "phases/14-agent-engineering/25-multi-agent-debate",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 6
+  },
+  {
+    "chapter": "p14-c26",
+    "lessonPath": "phases/14-agent-engineering/26-failure-modes-agentic",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p14-c27",
+    "lessonPath": "phases/14-agent-engineering/27-prompt-injection-defense",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c28",
+    "lessonPath": "phases/14-agent-engineering/28-orchestration-patterns",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c29",
+    "lessonPath": "phases/14-agent-engineering/29-production-runtimes",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c30",
+    "lessonPath": "phases/14-agent-engineering/30-eval-driven-agent-development",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p14-c31",
+    "lessonPath": "phases/14-agent-engineering/31-agent-workbench-why-models-fail",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c32",
+    "lessonPath": "phases/14-agent-engineering/32-minimal-agent-workbench",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 4
+  },
+  {
+    "chapter": "p14-c33",
+    "lessonPath": "phases/14-agent-engineering/33-instructions-as-executable-constraints",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c34",
+    "lessonPath": "phases/14-agent-engineering/34-repo-memory-and-state",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c35",
+    "lessonPath": "phases/14-agent-engineering/35-initialization-scripts",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c36",
+    "lessonPath": "phases/14-agent-engineering/36-scope-contracts",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c37",
+    "lessonPath": "phases/14-agent-engineering/37-runtime-feedback-loops",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c38",
+    "lessonPath": "phases/14-agent-engineering/38-verification-gates",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c39",
+    "lessonPath": "phases/14-agent-engineering/39-reviewer-agent",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c40",
+    "lessonPath": "phases/14-agent-engineering/40-multi-session-handoff",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c41",
+    "lessonPath": "phases/14-agent-engineering/41-workbench-for-real-repos",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p14-c42",
+    "lessonPath": "phases/14-agent-engineering/42-agent-workbench-capstone",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 5
+  },
+  {
+    "chapter": "p15-c01",
+    "lessonPath": "phases/15-autonomous-systems/01-long-horizon-agents",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c02",
+    "lessonPath": "phases/15-autonomous-systems/02-star-family-reasoning",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p15-c03",
+    "lessonPath": "phases/15-autonomous-systems/03-alphaevolve-evolutionary-coding",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p15-c04",
+    "lessonPath": "phases/15-autonomous-systems/04-darwin-godel-machine",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c05",
+    "lessonPath": "phases/15-autonomous-systems/05-ai-scientist-v2",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p15-c06",
+    "lessonPath": "phases/15-autonomous-systems/06-automated-alignment-research",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c07",
+    "lessonPath": "phases/15-autonomous-systems/07-recursive-self-improvement",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c08",
+    "lessonPath": "phases/15-autonomous-systems/08-bounded-self-improvement",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c09",
+    "lessonPath": "phases/15-autonomous-systems/09-coding-agent-landscape",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c10",
+    "lessonPath": "phases/15-autonomous-systems/10-claude-code-permission-modes",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c11",
+    "lessonPath": "phases/15-autonomous-systems/11-browser-agents",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c12",
+    "lessonPath": "phases/15-autonomous-systems/12-durable-execution",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c13",
+    "lessonPath": "phases/15-autonomous-systems/13-cost-governors",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c14",
+    "lessonPath": "phases/15-autonomous-systems/14-kill-switches-canaries",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c15",
+    "lessonPath": "phases/15-autonomous-systems/15-propose-then-commit",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c16",
+    "lessonPath": "phases/15-autonomous-systems/16-checkpoints-rollback",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c17",
+    "lessonPath": "phases/15-autonomous-systems/17-constitutional-ai",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c18",
+    "lessonPath": "phases/15-autonomous-systems/18-llama-guard",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c19",
+    "lessonPath": "phases/15-autonomous-systems/19-anthropic-rsp",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c20",
+    "lessonPath": "phases/15-autonomous-systems/20-openai-preparedness-deepmind-fsf",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c21",
+    "lessonPath": "phases/15-autonomous-systems/21-metr-external-evaluation",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p15-c22",
+    "lessonPath": "phases/15-autonomous-systems/22-cais-caisi-societal-risk",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c01",
+    "lessonPath": "phases/16-multi-agent-and-swarms/01-why-multi-agent",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p16-c02",
+    "lessonPath": "phases/16-multi-agent-and-swarms/02-fipa-acl-heritage",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p16-c03",
+    "lessonPath": "phases/16-multi-agent-and-swarms/03-communication-protocols",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 5,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p16-c04",
+    "lessonPath": "phases/16-multi-agent-and-swarms/04-primitive-model",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c05",
+    "lessonPath": "phases/16-multi-agent-and-swarms/05-supervisor-orchestrator-pattern",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c06",
+    "lessonPath": "phases/16-multi-agent-and-swarms/06-hierarchical-architecture",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p16-c07",
+    "lessonPath": "phases/16-multi-agent-and-swarms/07-society-of-mind-debate",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c08",
+    "lessonPath": "phases/16-multi-agent-and-swarms/08-role-specialization",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c09",
+    "lessonPath": "phases/16-multi-agent-and-swarms/09-parallel-swarm-networks",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c10",
+    "lessonPath": "phases/16-multi-agent-and-swarms/10-group-chat-speaker-selection",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c11",
+    "lessonPath": "phases/16-multi-agent-and-swarms/11-handoffs-and-routines",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c12",
+    "lessonPath": "phases/16-multi-agent-and-swarms/12-a2a-protocol",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c13",
+    "lessonPath": "phases/16-multi-agent-and-swarms/13-shared-memory-blackboard",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c14",
+    "lessonPath": "phases/16-multi-agent-and-swarms/14-consensus-and-bft",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c15",
+    "lessonPath": "phases/16-multi-agent-and-swarms/15-voting-debate-topology",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p16-c16",
+    "lessonPath": "phases/16-multi-agent-and-swarms/16-negotiation-bargaining",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c17",
+    "lessonPath": "phases/16-multi-agent-and-swarms/17-generative-agents-simulation",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c18",
+    "lessonPath": "phases/16-multi-agent-and-swarms/18-theory-of-mind-coordination",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c19",
+    "lessonPath": "phases/16-multi-agent-and-swarms/19-swarm-optimization-pso-aco",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p16-c20",
+    "lessonPath": "phases/16-multi-agent-and-swarms/20-marl-maddpg-qmix-mappo",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p16-c21",
+    "lessonPath": "phases/16-multi-agent-and-swarms/21-agent-economies",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c22",
+    "lessonPath": "phases/16-multi-agent-and-swarms/22-production-scaling-queues-checkpoints",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p16-c23",
+    "lessonPath": "phases/16-multi-agent-and-swarms/23-failure-modes-mast-groupthink",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p16-c24",
+    "lessonPath": "phases/16-multi-agent-and-swarms/24-evaluation-coordination-benchmarks",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p16-c25",
+    "lessonPath": "phases/16-multi-agent-and-swarms/25-case-studies-2026-sota",
+    "importance": "Extension",
+    "targetQuestions": 1,
+    "source": "key-terms",
+    "quizQuestionsAvailable": 0,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c01",
+    "lessonPath": "phases/17-infrastructure-and-production/01-managed-llm-platforms",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 7,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c02",
+    "lessonPath": "phases/17-infrastructure-and-production/02-inference-platform-economics",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c03",
+    "lessonPath": "phases/17-infrastructure-and-production/03-gpu-autoscaling-kubernetes",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p17-c04",
+    "lessonPath": "phases/17-infrastructure-and-production/04-vllm-serving-internals",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c05",
+    "lessonPath": "phases/17-infrastructure-and-production/05-eagle3-speculative-decoding",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c06",
+    "lessonPath": "phases/17-infrastructure-and-production/06-sglang-radixattention",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p17-c07",
+    "lessonPath": "phases/17-infrastructure-and-production/07-tensorrt-llm-blackwell",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p17-c08",
+    "lessonPath": "phases/17-infrastructure-and-production/08-inference-metrics-goodput",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c09",
+    "lessonPath": "phases/17-infrastructure-and-production/09-production-quantization",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c10",
+    "lessonPath": "phases/17-infrastructure-and-production/10-cold-start-mitigation",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p17-c11",
+    "lessonPath": "phases/17-infrastructure-and-production/11-multi-region-kv-locality",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c12",
+    "lessonPath": "phases/17-infrastructure-and-production/12-edge-inference",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p17-c13",
+    "lessonPath": "phases/17-infrastructure-and-production/13-llm-observability",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p17-c14",
+    "lessonPath": "phases/17-infrastructure-and-production/14-prompt-semantic-caching",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c15",
+    "lessonPath": "phases/17-infrastructure-and-production/15-batch-apis",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p17-c16",
+    "lessonPath": "phases/17-infrastructure-and-production/16-model-routing",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c17",
+    "lessonPath": "phases/17-infrastructure-and-production/17-disaggregated-prefill-decode",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c18",
+    "lessonPath": "phases/17-infrastructure-and-production/18-vllm-production-stack-lmcache",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p17-c19",
+    "lessonPath": "phases/17-infrastructure-and-production/19-ai-gateways",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p17-c20",
+    "lessonPath": "phases/17-infrastructure-and-production/20-shadow-canary-progressive",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c21",
+    "lessonPath": "phases/17-infrastructure-and-production/21-ab-testing-llm-features",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p17-c22",
+    "lessonPath": "phases/17-infrastructure-and-production/22-load-testing-llm-apis",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 11
+  },
+  {
+    "chapter": "p17-c23",
+    "lessonPath": "phases/17-infrastructure-and-production/23-sre-for-ai",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c24",
+    "lessonPath": "phases/17-infrastructure-and-production/24-chaos-engineering-llm",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c25",
+    "lessonPath": "phases/17-infrastructure-and-production/25-security-secrets-audit",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p17-c26",
+    "lessonPath": "phases/17-infrastructure-and-production/26-compliance-frameworks",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p17-c27",
+    "lessonPath": "phases/17-infrastructure-and-production/27-finops-llms",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 10
+  },
+  {
+    "chapter": "p17-c28",
+    "lessonPath": "phases/17-infrastructure-and-production/28-self-hosted-serving-selection",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p18-c01",
+    "lessonPath": "phases/18-ethics-safety-alignment/01-instruction-following-alignment-signal",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c02",
+    "lessonPath": "phases/18-ethics-safety-alignment/02-reward-hacking-goodhart",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p18-c03",
+    "lessonPath": "phases/18-ethics-safety-alignment/03-direct-preference-optimization-family",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 9
+  },
+  {
+    "chapter": "p18-c04",
+    "lessonPath": "phases/18-ethics-safety-alignment/04-sycophancy-rlhf-amplification",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p18-c05",
+    "lessonPath": "phases/18-ethics-safety-alignment/05-constitutional-ai-rlaif",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c06",
+    "lessonPath": "phases/18-ethics-safety-alignment/06-mesa-optimization-deceptive-alignment",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 8
+  },
+  {
+    "chapter": "p18-c07",
+    "lessonPath": "phases/18-ethics-safety-alignment/07-sleeper-agents-persistent-deception",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c08",
+    "lessonPath": "phases/18-ethics-safety-alignment/08-in-context-scheming-frontier-models",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c09",
+    "lessonPath": "phases/18-ethics-safety-alignment/09-alignment-faking",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c10",
+    "lessonPath": "phases/18-ethics-safety-alignment/10-ai-control-subversion",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c11",
+    "lessonPath": "phases/18-ethics-safety-alignment/11-scalable-oversight-weak-to-strong",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c12",
+    "lessonPath": "phases/18-ethics-safety-alignment/12-red-teaming-pair-automated-attacks",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c13",
+    "lessonPath": "phases/18-ethics-safety-alignment/13-many-shot-jailbreaking",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c14",
+    "lessonPath": "phases/18-ethics-safety-alignment/14-ascii-art-visual-jailbreaks",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c15",
+    "lessonPath": "phases/18-ethics-safety-alignment/15-indirect-prompt-injection",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c16",
+    "lessonPath": "phases/18-ethics-safety-alignment/16-red-team-tooling-garak-llamaguard-pyrit",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c17",
+    "lessonPath": "phases/18-ethics-safety-alignment/17-wmdp-dual-use-evaluation",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c18",
+    "lessonPath": "phases/18-ethics-safety-alignment/18-frontier-safety-frameworks-rsp-pf-fsf",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c19",
+    "lessonPath": "phases/18-ethics-safety-alignment/19-model-welfare-research",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c20",
+    "lessonPath": "phases/18-ethics-safety-alignment/20-bias-representational-harm",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c21",
+    "lessonPath": "phases/18-ethics-safety-alignment/21-fairness-criteria-group-individual-counterfactual",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c22",
+    "lessonPath": "phases/18-ethics-safety-alignment/22-differential-privacy-for-llms",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c23",
+    "lessonPath": "phases/18-ethics-safety-alignment/23-watermarking-synthid-stable-signature-c2pa",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c24",
+    "lessonPath": "phases/18-ethics-safety-alignment/24-regulatory-frameworks-eu-us-uk-korea",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c25",
+    "lessonPath": "phases/18-ethics-safety-alignment/25-echoleak-cves-for-ai",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c26",
+    "lessonPath": "phases/18-ethics-safety-alignment/26-model-system-dataset-cards",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c27",
+    "lessonPath": "phases/18-ethics-safety-alignment/27-data-provenance-training-governance",
+    "importance": "Core",
+    "targetQuestions": 4,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c28",
+    "lessonPath": "phases/18-ethics-safety-alignment/28-alignment-research-ecosystem",
+    "importance": "Important",
+    "targetQuestions": 3,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c29",
+    "lessonPath": "phases/18-ethics-safety-alignment/29-moderation-systems-openai-perspective-llamaguard",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  },
+  {
+    "chapter": "p18-c30",
+    "lessonPath": "phases/18-ethics-safety-alignment/30-dual-use-risk-cyber-bio-chem-nuclear",
+    "importance": "Supporting",
+    "targetQuestions": 2,
+    "source": "quiz+key-terms",
+    "quizQuestionsAvailable": 6,
+    "keyTermsAvailable": 7
+  }
+]
